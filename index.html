@@ -8,13 +8,16 @@
 <meta property="og:title" content="Lab19 | Foundational Marketing Ops for Scale">
 <meta property="og:description" content="HubSpot and marketing operations consulting for early-stage B2B tech startups.">
 <meta property="og:type" content="website">
-<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;family=Caveat:wght@600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#F4F2EC}
 a{color:#153E35}a:hover{color:#0C2A23}
 input,textarea,select{font:inherit}
+@media (max-width: 640px){.nav-link{display:none}.site-header{flex-wrap:nowrap!important;padding:12px 20px!important}.site-header nav{gap:0!important}.hero-inner{padding:56px 20px 48px!important}}
 </style>
 <style>html{scroll-behavior:smooth}img{max-width:100%}</style>
 </head>
@@ -23,12 +26,12 @@ input,textarea,select{font:inherit}
 
 <!-- NAV -->
 <header style="border-bottom: 1px solid #DDD9CF">
-<div style="max-width: 1240px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<div class="site-header" style="max-width: 1240px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
 <a href="#top" style="display: inline-flex; align-items: center; min-height: 44px"><img src="assets/lab19-logo.png" alt="Lab19" style="height: 32px; width: auto; display: block"></a>
 <nav style="display: flex; flex-wrap: wrap; gap: 30px; align-items: center; font-size: 16px; font-weight: 500">
-<a href="#services" style="color: #153E35; text-decoration: none">Services</a>
-<a href="#approach" style="color: #153E35; text-decoration: none">Approach</a>
-<a href="#about" style="color: #153E35; text-decoration: none">Alaina</a>
+<a href="#services" class="nav-link" style="color: #153E35; text-decoration: none">Services</a>
+<a href="#approach" class="nav-link" style="color: #153E35; text-decoration: none">Approach</a>
+<a href="#about" class="nav-link" style="color: #153E35; text-decoration: none">Alaina</a>
 <a href="#contact" style="background: #CFEAF6; color: #153E35; text-decoration: none; padding: 11px 24px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; font-weight: 600">Book a call</a>
 </nav>
 </div>
@@ -36,7 +39,7 @@ input,textarea,select{font:inherit}
 
 <!-- HERO -->
 <section id="top">
-<div style="max-width: 1040px; margin: 0 auto; padding: 120px 32px 64px; text-align: center">
+<div class="hero-inner" style="max-width: 1040px; margin: 0 auto; padding: 120px 32px 64px; text-align: center">
 <p style="margin: 0 0 28px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #3B6658">Marketing operations · HubSpot CRM · Boston</p>
 <h1 style="margin: 0; font-weight: 800; font-size: clamp(46px, 7vw, 88px); line-height: 1.04; letter-spacing: -0.035em">Foundational <span style="position: relative; display: inline-block; padding: 0 0.12em">Marketing Ops<svg aria-hidden="true" viewBox="0 0 400 90" preserveAspectRatio="none" style="position: absolute; left: -8%; top: -24%; width: 116%; height: 150%; overflow: visible"><path d="M24 52 C20 18 360 6 388 38 C410 66 120 92 30 70 C4 62 18 30 90 20" fill="none" stroke="#6EC1E4" stroke-opacity="0.45" stroke-width="5" stroke-linecap="round"></path></svg></span> for Scale</h1>
 <p style="margin: 32px auto 0; font-size: 21px; line-height: 1.55; color: #3B4F48; max-width: 680px">Lab19 helps early-stage B2B tech startups build the operational foundation for scalable demand generation. Strategic thinking, hands-on HubSpot implementation, one senior operator.</p>
